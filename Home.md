@@ -1,6 +1,7 @@
+新建控制台项目
 Install-Package Google-Authenticator-netcore -Version 1.1.0
 
-`class Program
+class Program
     {
         static void Main(string[] args)
         {
@@ -23,4 +24,4 @@ Install-Package Google-Authenticator-netcore -Version 1.1.0
                 Console.WriteLine("验证失败");
             }
         }
-    }`
+    }
