@@ -1,9 +1,6 @@
 新建控制台项目
 Install-Package Google-Authenticator-netcore -Version 1.1.0
-
-class Program
-    {
-        static void Main(string[] args)
+`        static void Main(string[] args)
         {
             TwoFactorAuthenticator tfa = new TwoFactorAuthenticator();
             var setupInfo = tfa.GenerateSetupCode("Name of the app", "More info ABout the App", "mysecretkey", 300, 300); //the width and height of the Qr Code in pixels
@@ -23,5 +20,4 @@ class Program
             {
                 Console.WriteLine("验证失败");
             }
-        }
-    }
+        }`
