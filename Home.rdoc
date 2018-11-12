@@ -1,8 +1,6 @@
 新建控制台项目
 引入nuget包 Google-Authenticator-netcore
 
-`namespace ConsoleApp12
-{
     class Program
     {
         static void Main(string[] args)
@@ -27,4 +25,3 @@
             }
         }
     }
-}`
